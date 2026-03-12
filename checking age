@@ -1,0 +1,5 @@
+g = int(input("Enter age if want to enroll in the class:"))
+if (g <= 20 and g >= 10):
+    print("You can enroll in the class")
+else:
+    print("You cannot enroll in the class")
